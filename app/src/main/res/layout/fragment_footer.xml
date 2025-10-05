@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:background="#ED1C24">
+
+    <!-- Background shape with cutout effect (if needed, can be done via drawable or BottomAppBar) -->
+
+    <!-- Icons Layout -->
+    <LinearLayout
+        android:id="@+id/footer_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="5"
+        android:paddingHorizontal="16dp"
+        android:layout_gravity="bottom">
+
+        <!-- Home Icon -->
+        <ImageButton
+            android:id="@+id/nav_home"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:src="@drawable/home"
+            android:contentDescription="Home" />
+
+        <!-- Profile Icon -->
+        <ImageButton
+            android:id="@+id/nav_profile"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:src="@drawable/profile1"
+            android:contentDescription="Profile" />
+
+        <!-- Placeholder for center FAB or cutout -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+        <!-- Blog/Feed Icon -->
+        <ImageButton
+            android:id="@+id/nav_feed"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:src="@drawable/comment"
+            android:contentDescription="Feed" />
+
+        <!-- Favorites Icon -->
+        <ImageButton
+            android:id="@+id/nav_favorites"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:src="@drawable/heart1"
+            android:contentDescription="Favorites" />
+    </LinearLayout>
+
+    <!-- Optional: Center Floating Button overlapping footer -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/fab_center"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="-32dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/circle_red_background"
+        android:src="@drawable/add"
+        android:contentDescription="Add" />
+
+</FrameLayout>

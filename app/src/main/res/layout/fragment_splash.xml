@@ -1,0 +1,38 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_color_background">
+
+    <TextView
+        android:id="@+id/logo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Foodgo"
+        android:textColor="@android:color/white"
+        android:textSize="40sp"
+        android:layout_centerInParent="true"
+        android:fontFamily="cursive"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/burger_big"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="-30dp"
+        android:layout_marginBottom="2dp"
+        android:contentDescription="Big burger"
+        android:src="@drawable/burger_big" />
+
+    <ImageView
+        android:id="@+id/burger_small"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="78dp"
+        android:layout_marginBottom="2dp"
+        android:contentDescription="Small burger"
+        android:src="@drawable/burger_small" />
+</RelativeLayout>

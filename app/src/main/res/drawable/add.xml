@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:top="8dp">
+        <bitmap
+            android:src="@drawable/line1"
+            android:gravity="top|center_horizontal" />
+    </item>
+
+    <item android:left="8dp">
+        <bitmap
+            android:src="@drawable/line2"
+            android:gravity="left|center_vertical" />
+    </item>
+</layer-list>

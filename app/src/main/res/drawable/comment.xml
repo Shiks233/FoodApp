@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="0dp">
+        <bitmap
+            android:src="@drawable/comment3"
+            android:gravity="top|center_horizontal" />
+    </item>
+    <item android:top="7dp">
+        <bitmap
+            android:src="@drawable/comment2"
+            android:gravity="top|center_horizontal" />
+    </item>
+
+    <item android:top="13dp">
+        <bitmap
+            android:src="@drawable/comment1"
+            android:gravity="top|center_horizontal" />
+    </item>
+</layer-list>
